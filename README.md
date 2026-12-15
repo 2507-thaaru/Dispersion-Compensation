@@ -1,5 +1,6 @@
 # Dispersion-Compensation
 # Dispersion Compensation
+name=Thaarunya A(212223060286)
 
 ## Objective
 Design and simulate a fiber optic system using dispersion-compensating fiber to reduce chromatic dispersion.
