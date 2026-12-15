@@ -1,9 +1,8 @@
-# Dispersion-Compensation
-# Dispersion Compensation
+# Dispersion limited fiber length
 name=Thaarunya A(212223060286)
 
 ## Objective
-Design and simulate a fiber optic system using dispersion-compensating fiber to reduce chromatic dispersion.
+Design and simulate a fiber optic system using dispersion-limited length of  fiber to reduce chromatic dispersion.
 
 ## Theory
 <img width="1398" height="500" alt="image" src="https://github.com/user-attachments/assets/a922bb4a-e871-4643-96a5-b78350cfb8d1" />
